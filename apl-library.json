@@ -1,20 +1,20 @@
 {
-  "name": "simhash",
-  "package": "simhash",
-  "version": "1.0.0",
-  "title": "مكتبة simhash — مكتبة simhash للغة APL للغة APL",
-  "description": "مكتبة simhash للغة APL. كلمات عربية للغة APL تلف حزمة simhash.",
-  "entry": "simhash_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "simhash"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "simhash"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-simhash"
+ "name": "simhash",
+ "package": "simhash",
+ "version": "1.0.0",
+ "title": "مكتبة simhash للغة APL",
+ "description": "مكتبة simhash للغة APL. كلمات عربية للغة APL تلف حزمة simhash.",
+ "entry": "simhash_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "simhash"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "simhash"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-simhash"
 }
