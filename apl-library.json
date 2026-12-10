@@ -3,7 +3,7 @@
  "package": "simhash",
  "version": "1.0.0",
  "title": "مكتبة simhash للغة APL",
- "description": "مكتبة simhash للغة APL. كلمات عربية للغة APL تلف حزمة simhash.",
+ "description": "بصمات تشابه النصوص بخوارزمية Simhash بأسماء عربية: السمات والبناء.",
  "entry": "simhash_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
